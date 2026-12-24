@@ -2,7 +2,7 @@
 
 Rohan Kalia · Student ID 0206 · Visual AI · December 2026
 
-Showcase video: TODO (YouTube link)
+Showcase video: [https://youtu.be/K6T4ojnNxn4](https://youtu.be/K6T4ojnNxn4)
 
 ## 1. Introduction and motivation
 

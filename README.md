@@ -12,35 +12,35 @@ labels were derived.
 
 Visual AI Mini Project: Visual Intelligence Studio (Option B: interdisciplinary / microscopy).
 
-|                |                                                      |
-| -------------- | ---------------------------------------------------- |
-| Student        | Rohan Kalia                                          |
-| Student ID     | 0206                                                 |
-| Course         | Visual AI                                            |
-| Showcase video | Link to be added                                     |
-| Report         | [REPORT.md](REPORT.md)                               |
+|                |                                                              |
+| -------------- | ------------------------------------------------------------ |
+| Student        | Rohan Kalia                                                  |
+| Student ID     | 0206                                                         |
+| Course         | Visual AI                                                    |
+| Showcase video | [https://youtu.be/K6T4ojnNxn4](https://youtu.be/K6T4ojnNxn4) |
+| Report         | [REPORT.md](REPORT.md)                                       |
 
 ## Screenshots
 
 ![Gradio app with a query cell and its neighbours](docs/images/gradio_query.png)
 
-*Gradio app: cell 26504 selected (red), with its 12 nearest neighbours (white in the grid, listed below it). Features: `cnn_all`.*
+*Gradio app: cell 26504 selected (red), with its 12 nearest neighbours (white in the grid, listed below it). Features:* `cnn_all`*.*
 
 ![Streamlit app with a selected cell and its neighbours](docs/images/streamlit_query.png)
 
-*Streamlit app: cell 9623 selected, with its three raw channels and 12 nearest neighbours. Features: `cnn_all`.*
+*Streamlit app: cell 9623 selected, with its three raw channels and 12 nearest neighbours. Features:* `cnn_all`*.*
 
 ![Grid saved by the command-line tool](docs/images/cli_grid.png)
 
-*Command line: 400 cells saved by `python grid_generator.py --feature cnn_labelfree --order similarity_pca`.*
+*Command line: 400 cells saved by* `python grid_generator.py --feature cnn_labelfree --order similarity_pca`*.*
 
 ![Random and PCA arrangements of the same cells](docs/images/draft/arrangement_random_vs_pca.png)
 
-*Arrangements: the same 400 cells in random order (left) and in `cnn_labelfree` PCA order (right).*
+*Arrangements: the same 400 cells in random order (left) and in* `cnn_labelfree` *PCA order (right).*
 
 ![Gradio evaluation panel](docs/images/gradio_evaluate.png)
 
-*Gradio app, Evaluate panel: precision@12 per phase next to chance, for `cnn_labelfree`.*
+*Gradio app, Evaluate panel: precision@12 per phase next to chance, for* `cnn_labelfree`*.*
 
 Cell images are adapted from [BBBC048](https://bbbc.broadinstitute.org/BBBC048) (Andrew Filby, Newcastle University), CC BY-NC-SA 3.0.
 
