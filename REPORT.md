@@ -4,6 +4,8 @@ Rohan Kalia · Student ID 0206 · Visual AI · December 2026
 
 Showcase video: [https://youtu.be/K6T4ojnNxn4](https://youtu.be/K6T4ojnNxn4)
 
+GitHub repository: [https://github.com/R-0-H-A-N/VisualAI_MiniProject](https://github.com/R-0-H-A-N/VisualAI_MiniProject)
+
 ## 1. Introduction and motivation
 
 A cell's position in the cell cycle is normally read using a DNA stain. This project asks how much of that information is visible without the stain, in a cell's shape and texture alone, and what a visual grid reveals that a single accuracy score would hide.

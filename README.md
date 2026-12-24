@@ -18,6 +18,7 @@ Visual AI Mini Project: Visual Intelligence Studio (Option B: interdisciplinary 
 | Student ID     | 0206                                                         |
 | Course         | Visual AI                                                    |
 | Showcase video | [https://youtu.be/K6T4ojnNxn4](https://youtu.be/K6T4ojnNxn4) |
+| GitHub         | [https://github.com/R-0-H-A-N/VisualAI_MiniProject](https://github.com/R-0-H-A-N/VisualAI_MiniProject) |
 | Report         | [REPORT.md](REPORT.md)                                       |
 
 ## Screenshots
@@ -183,7 +184,7 @@ limitations.
 
 ## Video
 
-Link to be added.
+[https://youtu.be/K6T4ojnNxn4](https://youtu.be/K6T4ojnNxn4)
 
 ## AI use disclosure
 
