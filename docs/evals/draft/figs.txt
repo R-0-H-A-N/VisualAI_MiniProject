@@ -1,0 +1,6 @@
+[(9623, 'G2'), (18966, 'Anaphase'), (26504, 'Anaphase'), (2415, 'Telophase'), (13071, 'G2'), (16927, 'S'), (13681, 'G2'), (4022, 'S'), (8076, 'S'), (22517, 'S')]
+cnn_labelfree PC1+PC2 variance share 0.172
+cnn_all PC1+PC2 variance share 0.197
+hog_labelfree PC1+PC2 variance share 0.16
+intensity_hist PC1+PC2 variance share 0.232
+nuclear_morphology PC1+PC2 variance share 0.623

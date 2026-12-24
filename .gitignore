@@ -1,0 +1,47 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Environment and Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Dataset (CC BY-NC-SA 3.0, 1.5 GB) - download with prepare_dataset.py, never commit
+data/raw/
+data/BBBC048/
+data/thumbs/
+data/*
+
+# Generated caches - rebuild with extract_features.py
+features/
+outputs/
+
+# Local tooling
+.remember/
+.claude/settings.local.json
+.gradio/
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
+
+# Showcase video recordings: these go on YouTube, not in the repo
+*.mp4
+*.mov
+*.mkv
+
+# Assignment brief: the professor's document, kept locally only
+docs/*.pdf
+
+# Misc
+docs/VIDEO_PLAN.md
+TODO.md

@@ -1,0 +1,43 @@
+ROT hog_labelfree  G1         n=100 precision@12 at 0/90/180 deg: [0.759, 0.688, 0.707]
+ROT hog_labelfree  S          n=100 precision@12 at 0/90/180 deg: [0.307, 0.251, 0.281]
+ROT hog_labelfree  G2         n=100 precision@12 at 0/90/180 deg: [0.642, 0.627, 0.662]
+ROT hog_labelfree  Prophase   n=100 precision@12 at 0/90/180 deg: [0.26, 0.185, 0.198]
+ROT hog_labelfree  Metaphase  n= 68 precision@12 at 0/90/180 deg: [0.021, 0.028, 0.013]
+ROT hog_labelfree  Anaphase   n= 15 precision@12 at 0/90/180 deg: [0.033, 0.033, 0.033]
+ROT hog_labelfree  Telophase  n= 27 precision@12 at 0/90/180 deg: [1.0, 0.0, 1.0]
+ROT cnn_labelfree  G1         n=100 precision@12 at 0/90/180 deg: [0.762, 0.684, 0.758]
+ROT cnn_labelfree  S          n=100 precision@12 at 0/90/180 deg: [0.296, 0.304, 0.318]
+ROT cnn_labelfree  G2         n=100 precision@12 at 0/90/180 deg: [0.568, 0.612, 0.57]
+ROT cnn_labelfree  Prophase   n=100 precision@12 at 0/90/180 deg: [0.206, 0.175, 0.211]
+ROT cnn_labelfree  Metaphase  n= 68 precision@12 at 0/90/180 deg: [0.043, 0.033, 0.044]
+ROT cnn_labelfree  Anaphase   n= 15 precision@12 at 0/90/180 deg: [0.017, 0.011, 0.006]
+ROT cnn_labelfree  Telophase  n= 27 precision@12 at 0/90/180 deg: [0.713, 0.009, 0.691]
+non-Telophase cells with >=1 Telophase HOG neighbours: {'G2': 164, 'S': 77, 'G1': 47, 'Prophase': 5, 'Anaphase': 5}
+non-Telophase cells with >=6 Telophase HOG neighbours: {'G2': 28, 'S': 10, 'G1': 4, 'Anaphase': 2, 'Prophase': 1}
+non-Telophase cells with >=10 Telophase HOG neighbours: {'G2': 5, 'G1': 2, 'Prophase': 1, 'S': 1}
+non-Telophase cells with >=12 Telophase HOG neighbours: {}
+top doublet-like: [(10168, 'G2', 11), (13071, 'G2', 11), (23714, 'G1', 11), (28453, 'G2', 11), (4432, 'Prophase', 10), (4665, 'G1', 10), (8287, 'G2', 10), (28174, 'S', 10), (28508, 'G2', 10), (2454, 'G2', 9), (5529, 'G1', 9), (9444, 'G2', 9), (10092, 'G2', 9), (22607, 'G2', 9), (27355, 'G2', 9), (29698, 'G2', 9), (31637, 'G2', 9), (16927, 'S', 8), (18966, 'Anaphase', 8), (609, 'G2', 7), (2288, 'G2', 7), (9623, 'G2', 7), (13681, 'G2', 7), (16909, 'G2', 7), (17575, 'G2', 7), (18515, 'G2', 7), (20249, 'S', 7), (21971, 'S', 7), (24578, 'G2', 7), (29335, 'G2', 7)]
+duplicate pair:
+      item_id  cell_id phase
+835      835     1336    G1
+836      836     1337    G1
+Q 19664 Metaphase cnn_labelfree [(11165, 'Metaphase'), (2964, 'Metaphase'), (12712, 'Metaphase'), (24093, 'Prophase'), (24438, 'G2'), (28206, 'Prophase'), (11547, 'G2'), (9074, 'Metaphase'), (19201, 'G2'), (1556, 'Prophase'), (8734, 'G2'), (17662, 'Metaphase')]
+Q 19664 Metaphase cnn_all [(2964, 'Metaphase'), (11165, 'Metaphase'), (12712, 'Metaphase'), (19156, 'Prophase'), (29495, 'Metaphase'), (9074, 'Metaphase'), (10924, 'Prophase'), (28807, 'Metaphase'), (24093, 'Prophase'), (17662, 'Metaphase'), (1556, 'Prophase'), (21194, 'Prophase')]
+Q 19664 Metaphase hog_labelfree [(27421, 'Prophase'), (2938, 'G2'), (24393, 'Prophase'), (11165, 'Metaphase'), (12712, 'Metaphase'), (17603, 'Prophase'), (26398, 'G2'), (17553, 'G2'), (10983, 'G2'), (22258, 'Prophase'), (18878, 'G2'), (8199, 'Prophase')]
+Q 19664 Metaphase nuclear_morphology [(31394, 'G1'), (7972, 'G2'), (31376, 'Prophase'), (22501, 'S'), (8727, 'Metaphase'), (5519, 'S'), (24929, 'S'), (27618, 'G2'), (11014, 'S'), (24803, 'S'), (8699, 'S'), (29562, 'G2')]
+Q 19664 Metaphase intensity_hist [(29249, 'G2'), (6710, 'S'), (4550, 'G2'), (7049, 'G2'), (17987, 'G2'), (3848, 'G1'), (10525, 'G1'), (4948, 'G1'), (2618, 'G1'), (10656, 'G2'), (8745, 'S'), (13974, 'G2')]
+Q 26504 Anaphase cnn_labelfree [(19935, 'G2'), (28438, 'G2'), (6830, 'G2'), (29657, 'G2'), (2015, 'S'), (31378, 'G2'), (16855, 'G2'), (5271, 'Anaphase'), (20330, 'G2'), (23433, 'S'), (6319, 'G2'), (434, 'G2')]
+Q 26504 Anaphase cnn_all [(2856, 'Anaphase'), (17551, 'S'), (18966, 'Anaphase'), (31378, 'G2'), (284, 'S'), (5271, 'Anaphase'), (24533, 'Anaphase'), (20616, 'Anaphase'), (2015, 'S'), (30924, 'Anaphase'), (28438, 'G2'), (4846, 'Prophase')]
+Q 26504 Anaphase hog_labelfree [(20583, 'G2'), (24574, 'Telophase'), (7454, 'Telophase'), (25276, 'Telophase'), (24392, 'Telophase'), (32054, 'G2'), (21838, 'G2'), (24985, 'Telophase'), (2284, 'Telophase'), (18966, 'Anaphase'), (20330, 'G2'), (17029, 'G2')]
+Q 26504 Anaphase nuclear_morphology [(14026, 'Anaphase'), (30874, 'Prophase'), (31509, 'G1'), (26696, 'Prophase'), (7454, 'Telophase'), (27745, 'S'), (18966, 'Anaphase'), (24324, 'G2'), (20192, 'Prophase'), (2856, 'Anaphase'), (30924, 'Anaphase'), (30989, 'S')]
+Q 26504 Anaphase intensity_hist [(20665, 'G2'), (20678, 'G2'), (15774, 'S'), (30427, 'G2'), (12392, 'G2'), (24803, 'S'), (7785, 'G2'), (22127, 'G2'), (9684, 'G2'), (30289, 'G2'), (11203, 'S'), (13885, 'G2')]
+Q 2415 Telophase cnn_labelfree [(31932, 'Telophase'), (24392, 'Telophase'), (2824, 'Telophase'), (20968, 'Telophase'), (21127, 'Telophase'), (13953, 'Telophase'), (21141, 'Telophase'), (25276, 'Telophase'), (24619, 'Telophase'), (1661, 'Telophase'), (4588, 'Telophase'), (2284, 'Telophase')]
+Q 2415 Telophase cnn_all [(31932, 'Telophase'), (21127, 'Telophase'), (24392, 'Telophase'), (4588, 'Telophase'), (24619, 'Telophase'), (2824, 'Telophase'), (25276, 'Telophase'), (2284, 'Telophase'), (13953, 'Telophase'), (21934, 'Telophase'), (21141, 'Telophase'), (20968, 'Telophase')]
+Q 2415 Telophase hog_labelfree [(31932, 'Telophase'), (24985, 'Telophase'), (25276, 'Telophase'), (2284, 'Telophase'), (21141, 'Telophase'), (8712, 'Telophase'), (28623, 'Telophase'), (17135, 'Telophase'), (1661, 'Telophase'), (24619, 'Telophase'), (4588, 'Telophase'), (21835, 'Telophase')]
+Q 2415 Telophase nuclear_morphology [(1661, 'Telophase'), (21835, 'Telophase'), (21141, 'Telophase'), (26299, 'Telophase'), (13603, 'Telophase'), (6938, 'S'), (2284, 'Telophase'), (24392, 'Telophase'), (14716, 'Telophase'), (24985, 'Telophase'), (2630, 'G1'), (13953, 'Telophase')]
+Q 2415 Telophase intensity_hist [(16459, 'G1'), (13953, 'Telophase'), (8498, 'S'), (31932, 'Telophase'), (10477, 'G2'), (8314, 'G2'), (24914, 'S'), (6037, 'S'), (3243, 'G1'), (26318, 'G2'), (24544, 'G2'), (4564, 'S')]
+Q 29531 Prophase cnn_labelfree [(19123, 'Prophase'), (4044, 'Prophase'), (31969, 'Prophase'), (23203, 'G2'), (15060, 'Prophase'), (26704, 'Prophase'), (4616, 'Prophase'), (15830, 'Prophase'), (16832, 'Prophase'), (29926, 'Prophase'), (31285, 'Prophase'), (18263, 'Prophase')]
+Q 29531 Prophase cnn_all [(31969, 'Prophase'), (15830, 'Prophase'), (18263, 'Prophase'), (16832, 'Prophase'), (4044, 'Prophase'), (19123, 'Prophase'), (20892, 'Prophase'), (29926, 'Prophase'), (16859, 'Prophase'), (26704, 'Prophase'), (15060, 'Prophase'), (13886, 'Prophase')]
+Q 29531 Prophase hog_labelfree [(1550, 'Prophase'), (19123, 'Prophase'), (18561, 'Prophase'), (25512, 'Prophase'), (15790, 'Prophase'), (16463, 'Prophase'), (11753, 'Prophase'), (21557, 'Prophase'), (9152, 'G2'), (6491, 'Prophase'), (14946, 'G2'), (23660, 'Prophase')]
+Q 29531 Prophase nuclear_morphology [(12538, 'G1'), (11928, 'G2'), (17398, 'G1'), (8633, 'G1'), (6769, 'S'), (26352, 'G1'), (7129, 'S'), (17580, 'G2'), (181, 'G1'), (18692, 'G1'), (5239, 'G1'), (22683, 'S')]
+Q 29531 Prophase intensity_hist [(23501, 'S'), (14169, 'G2'), (18263, 'Prophase'), (5384, 'Prophase'), (9801, 'G2'), (12587, 'S'), (13667, 'G2'), (30293, 'G1'), (17416, 'G2'), (4817, 'G2'), (22002, 'S'), (26010, 'G1')]

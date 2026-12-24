@@ -1,0 +1,171 @@
+### image stats per phase (border = outermost 3 px ring)
+                           G1          S         G2   Prophase  Metaphase   Anaphase   Telophase
+brightfield_mean    91.531000  93.188000  96.639000  97.682000  94.371000  95.462000  110.980000
+brightfield_border  91.658997  93.392998  96.987000  98.098000  94.591003  96.242996  111.213997
+brightfield_bstd     2.638000   2.553000   2.552000   2.608000   2.268000   2.340000    2.002000
+brightfield_sat      0.000000   0.000000   0.000000   0.000000   0.000000   0.000000    0.000000
+dna_mean            14.151000  15.910000  18.129000  17.795000  14.320000  17.052000   16.993000
+dna_border           2.909000   2.499000   2.163000   1.889000   1.481000   1.873000    1.807000
+dna_bstd             0.793000   0.675000   0.592000   0.512000   0.486000   0.489000    0.495000
+dna_sat              0.000000   0.000000   0.000000   0.000000   0.000000   0.000000    0.000000
+darkfield_mean      43.947000  36.256000  31.682000  32.902000  23.767000  34.968000   35.054000
+darkfield_border    44.662998  36.793999  32.133999  33.592999  23.716000  36.362000   34.417999
+darkfield_bstd       2.872000   2.340000   2.052000   2.180000   1.524000   2.362000    2.206000
+darkfield_sat        0.000000   0.000000   0.000000   0.000000   0.000000   0.000000    0.000000
+DNA sum quartiles
+             count     mean      std      min      25%      50%      75%       max
+G1         14333.0  64569.0  15943.0  13621.0  54427.0  61640.0  71455.0  302357.0
+S           8616.0  71613.0  14715.0  20593.0  62258.0  69305.0  78782.0  222243.0
+G2          8601.0  80939.0  15043.0  26650.0  71191.0  78971.0  88897.0  189719.0
+Prophase     606.0  79769.0  13436.0  53209.0  70078.0  77515.0  87552.0  131449.0
+Metaphase     68.0  66062.0  12815.0  45767.0  56164.0  62379.0  71938.0  115128.0
+Anaphase      15.0  74545.0   6243.0  64028.0  70886.0  74277.0  79083.0   83574.0
+Telophase     27.0  74461.0   8448.0  52328.0  69940.0  74021.0  80024.0   94858.0
+       item_id  cell_id      phase  brightfield_mean  brightfield_border  brightfield_bstd  brightfield_sat  dna_mean  dna_border  dna_bstd  dna_sat  darkfield_mean  darkfield_border  darkfield_bstd  darkfield_sat
+419        419      678   Anaphase             94.86           94.349998              2.32              0.0     14.81        1.54      0.54      0.0           27.86         27.020000            1.57            0.0
+1661      1661     2666  Telophase            128.40          128.649994              2.25              0.0     18.39        1.65      0.49      0.0           47.46         50.810001            3.60            0.0
+2284      2284     3646  Telophase            121.14          121.379997              2.19              0.0     17.38        2.01      0.42      0.0           35.48         37.889999            2.53            0.0
+2415      2415     3843  Telophase            110.98          111.209999              1.88              0.0     17.86        1.93      0.48      0.0           40.31         41.650002            2.31            0.0
+2824      2824     4497  Telophase            120.88          121.570000              2.18              0.0     16.00        1.65      0.52      0.0           36.87         38.360001            2.66            0.0
+2856      2856     4550   Anaphase            102.03          102.309998              2.17              0.0     16.34        1.71      0.45      0.0           55.11         57.939999            3.10            0.0
+4588      4588     7296  Telophase             92.84           93.260002              1.84              0.0     19.13        1.74      0.54      0.0           19.78         19.889999            1.14            0.0
+5271      5271     8371   Anaphase            103.65          104.330002              2.49              0.0     18.95        1.87      0.53      0.0           28.53         27.920000            1.53            0.0
+7454      7454    11724  Telophase            115.09          114.580002              2.98              0.0     18.35        1.92      0.64      0.0           47.11         51.189999            2.76            0.0
+7885      7885    12432   Anaphase            102.95          103.199997              3.78              0.0     18.93        2.02      0.71      0.0           44.97         44.349998            2.77            0.0
+8712      8712    13708  Telophase            100.16           99.800003              1.97              0.0     19.47        2.29      0.56      0.0           11.80         11.700000            0.67            0.0
+13603    13603    21332  Telophase            100.91          101.150002              2.41              0.0     16.98        1.92      0.57      0.0           18.61         18.959999            0.95            0.0
+13953    13953    21879  Telophase            111.18          111.480003              2.65              0.0     14.29        1.77      0.44      0.0           42.72         45.639999            3.22            0.0
+14026    14026    22004   Anaphase            138.01          138.679993              2.55              0.0     16.98        1.81      0.56      0.0           46.47         49.349998            2.94            0.0
+14716    14716    23026  Telophase             88.89           89.330002              1.59              0.0     18.40        2.18      0.45      0.0            9.73          8.900000            0.37            0.0
+16992    16992    26511   Anaphase             98.61           99.889999              3.22              0.0     19.19        2.21      0.45      0.0           15.56         13.840000            0.77            0.0
+17135    17135    26724  Telophase            141.06          141.279999              1.44              0.0     21.78        1.87      0.41      0.0           24.95         23.190001            1.57            0.0
+18966    18966    29554   Anaphase             81.71           83.070000              2.05              0.0     15.85        1.86      0.49      0.0           30.57         31.420000            2.55            0.0
+19844    19844    30890   Anaphase             75.67           75.470001              2.18              0.0     18.66        2.27      0.76      0.0           34.08         35.150002            2.31            0.0
+20616    20616    32100   Anaphase             73.04           73.199997              1.68              0.0     17.57        1.87      0.33      0.0           20.55         21.590000            1.46            0.0
+20968    20968    32633  Telophase            121.61          121.989998              1.89              0.0     17.52        1.71      0.51      0.0           38.90         41.360001            2.86            0.0
+21127    21127    32898  Telophase            115.27          116.129997              1.90              0.0     18.01        1.80      0.40      0.0           24.80         23.320000            1.22            0.0
+21141    21141    32915  Telophase            129.30          129.470001              1.80              0.0     16.99        1.81      0.55      0.0           21.84         21.940001            1.33            0.0
+21835    21835    33963  Telophase             90.61           90.980003              1.77              0.0     16.60        1.28      0.47      0.0           14.65         14.800000            0.81            0.0
+21934    21934    34117  Telophase            130.84          130.690002              2.68              0.0     16.24        1.80      0.43      0.0           64.72         72.150002            4.75            0.0
+22671    22671    35204   Anaphase             92.03           92.940002              2.34              0.0     17.65        1.97      0.54      0.0           24.86         24.969999            1.78            0.0
+23732    23732    36801  Telophase             90.41           90.730003              1.81              0.0     14.67        1.62      0.59      0.0           18.71         18.610001            1.40            0.0
+24392    24392    37840  Telophase            112.85          113.550003              2.28              0.0     15.96        2.22      0.66      0.0           35.05         34.419998            2.29            0.0
+24533    24533    38061   Anaphase            101.77          103.269997              2.80              0.0     16.31        1.39      0.49      0.0           34.97         36.360001            2.07            0.0
+24574    24574    38123  Telophase            110.07          110.489998              2.44              0.0     15.08        1.64      0.53      0.0           29.27         28.610001            1.89            0.0
+24619    24619    38189  Telophase             98.05           98.150002              1.39              0.0     16.40        1.78      0.42      0.0           29.51         28.770000            1.74            0.0
+24985    24985    38769  Telophase            115.17          115.029999              2.28              0.0     16.12        1.93      0.36      0.0           96.15        103.419998            6.61            0.0
+25276    25276    39205  Telophase            108.56          108.910004              1.78              0.0     16.42        1.89      0.46      0.0           59.48         63.099998            3.60            0.0
+26299    26299    40741  Telophase            107.70          108.309998              2.07              0.0     17.99        1.79      0.45      0.0           20.58         18.870001            0.93            0.0
+26504    26504    41039   Anaphase             95.46           96.239998              2.54              0.0     17.48        1.85      0.42      0.0           41.01         42.310001            2.36            0.0
+26644    26644    41258  Telophase             91.75           91.959999              2.00              0.0     19.41        1.95      0.36      0.0           21.39         22.170000            1.51            0.0
+26903    26903    41639   Anaphase            109.23          108.110001              2.77              0.0     16.24        1.92      0.34      0.0           53.56         57.369999            3.57            0.0
+28623    28623    44319  Telophase            117.75          118.059998              3.13              0.0     15.58        2.15      0.54      0.0           73.19         79.489998            5.61            0.0
+30824    30824    47631  Telophase             91.78           92.250000              1.87              0.0     12.01        1.55      0.64      0.0           40.17         42.500000            2.21            0.0
+30924    30924    47789   Anaphase             72.78           73.000000              1.87              0.0     14.70        1.51      0.52      0.0           63.77         66.980003            4.35            0.0
+31382    31382    48547   Anaphase             71.99           72.510002              1.41              0.0     17.05        2.12      0.40      0.0           50.99         54.259998            3.17            0.0
+31932    31932    49378  Telophase            105.00          105.320000              3.08              0.0     18.51        2.69      1.47      0.0           39.93         40.529999            2.34            0.0
+### exact duplicate images
+brightfield 2 {'G1': 2}
+dna 2 {'G1': 2}
+darkfield 2 {'G1': 2}
+
+### cnn_labelfree: where the 12 neighbours fall (row = query phase)
+              G1      S     G2  Prophase  Metaphase  Anaphase  Telophase
+G1         0.758  0.181  0.059     0.002      0.000     0.000      0.000
+S          0.394  0.332  0.262     0.011      0.001     0.000      0.000
+G2         0.118  0.238  0.595     0.045      0.004     0.001      0.000
+Prophase   0.047  0.154  0.597     0.183      0.017     0.002      0.000
+Metaphase  0.074  0.162  0.578     0.141      0.043     0.002      0.000
+Anaphase   0.072  0.256  0.544     0.083      0.022     0.017      0.006
+Telophase  0.046  0.062  0.173     0.006      0.000     0.000      0.713
+adjacent tiles with same phase, 5 seeds: {'raster': '0.161 (min 0.145 max 0.172)', 'random': '0.165 (min 0.162 max 0.170)', 'similarity_pca': '0.217 (min 0.196 max 0.232)'}
+
+### cnn_all: where the 12 neighbours fall (row = query phase)
+              G1      S     G2  Prophase  Metaphase  Anaphase  Telophase
+G1         0.813  0.153  0.034     0.001      0.000     0.000      0.000
+S          0.322  0.370  0.299     0.008      0.001     0.000      0.000
+G2         0.047  0.189  0.720     0.042      0.003     0.000      0.000
+Prophase   0.009  0.056  0.416     0.458      0.059     0.002      0.000
+Metaphase  0.016  0.027  0.163     0.527      0.246     0.021      0.000
+Anaphase   0.000  0.039  0.122     0.367      0.194     0.194      0.083
+Telophase  0.000  0.006  0.043     0.003      0.000     0.022      0.926
+adjacent tiles with same phase, 5 seeds: {'raster': '0.161 (min 0.145 max 0.172)', 'random': '0.165 (min 0.162 max 0.170)', 'similarity_pca': '0.309 (min 0.282 max 0.333)'}
+
+### hog_labelfree: where the 12 neighbours fall (row = query phase)
+              G1      S     G2  Prophase  Metaphase  Anaphase  Telophase
+G1         0.773  0.158  0.066     0.003      0.000     0.000      0.001
+S          0.398  0.299  0.283     0.018      0.001     0.000      0.002
+G2         0.099  0.188  0.622     0.079      0.006     0.001      0.005
+Prophase   0.023  0.081  0.628     0.247      0.017     0.001      0.002
+Metaphase  0.029  0.098  0.625     0.224      0.021     0.002      0.000
+Anaphase   0.011  0.028  0.672     0.122      0.017     0.033      0.117
+Telophase  0.000  0.000  0.000     0.000      0.000     0.000      1.000
+adjacent tiles with same phase, 5 seeds: {'raster': '0.161 (min 0.145 max 0.172)', 'random': '0.165 (min 0.162 max 0.170)', 'similarity_pca': '0.313 (min 0.300 max 0.341)'}
+
+### intensity_hist: where the 12 neighbours fall (row = query phase)
+              G1      S     G2  Prophase  Metaphase  Anaphase  Telophase
+G1         0.730  0.194  0.071     0.004      0.001     0.000      0.000
+S          0.418  0.324  0.242     0.014      0.001     0.000      0.000
+G2         0.148  0.257  0.560     0.032      0.002     0.000      0.001
+Prophase   0.153  0.252  0.547     0.043      0.003     0.001      0.001
+Metaphase  0.455  0.268  0.241     0.029      0.006     0.000      0.000
+Anaphase   0.161  0.294  0.478     0.061      0.006     0.000      0.000
+Telophase  0.216  0.324  0.380     0.031      0.000     0.003      0.046
+adjacent tiles with same phase, 5 seeds: {'raster': '0.161 (min 0.145 max 0.172)', 'random': '0.165 (min 0.162 max 0.170)', 'similarity_pca': '0.198 (min 0.175 max 0.217)'}
+
+### nuclear_morphology: where the 12 neighbours fall (row = query phase)
+              G1      S     G2  Prophase  Metaphase  Anaphase  Telophase
+G1         0.699  0.214  0.080     0.006      0.001     0.000      0.000
+S          0.382  0.340  0.256     0.019      0.002     0.000      0.000
+G2         0.139  0.249  0.572     0.038      0.002     0.000      0.000
+Prophase   0.150  0.260  0.524     0.055      0.008     0.003      0.000
+Metaphase  0.224  0.271  0.241     0.088      0.163     0.012      0.000
+Anaphase   0.100  0.144  0.272     0.144      0.089     0.211      0.039
+Telophase  0.250  0.139  0.034     0.009      0.006     0.040      0.522
+adjacent tiles with same phase, 5 seeds: {'raster': '0.161 (min 0.145 max 0.172)', 'random': '0.165 (min 0.162 max 0.170)', 'similarity_pca': '0.378 (min 0.345 max 0.409)'}
+
+stratified seed0 {'S': 73, 'G1': 73, 'G2': 72, 'Prophase': 72, 'Metaphase': 68, 'Telophase': 27, 'Anaphase': 15}
+uniform seed0 {'G1': 179, 'G2': 121, 'S': 93, 'Prophase': 6, 'Telophase': 1}
+shared neighbours cnn_all/cnn_labelfree of 12: 4.664228599764458 {'Anaphase': 1.53, 'G1': 4.55, 'G2': 4.98, 'Metaphase': 2.16, 'Prophase': 3.92, 'S': 4.61, 'Telophase': 7.63}
+### cells whose neighbours unanimously carry one other phase in every feature set
+12 3 {'S->G1': 3}
+    [(4022, 'S', 'G1'), (8076, 'S', 'G1'), (22517, 'S', 'G1')]
+11 21 {'S->G1': 18, 'S->G2': 2, 'Prophase->G2': 1}
+    [(1181, 'S', 'G1'), (1468, 'S', 'G2'), (3225, 'S', 'G1'), (4022, 'S', 'G1'), (8076, 'S', 'G1'), (11171, 'S', 'G1'), (11515, 'S', 'G1'), (11703, 'S', 'G1'), (11725, 'S', 'G2'), (13248, 'S', 'G1'), (22517, 'S', 'G1'), (22839, 'S', 'G1')]
+10 72 {'S->G1': 61, 'S->G2': 6, 'G2->G1': 3, 'Prophase->G2': 2}
+    [(66, 'S', 'G1'), (808, 'S', 'G1'), (1141, 'S', 'G1'), (1181, 'S', 'G1'), (1283, 'S', 'G1'), (1305, 'S', 'G1'), (1468, 'S', 'G2'), (1557, 'S', 'G1'), (3225, 'S', 'G1'), (3231, 'S', 'G2'), (4022, 'S', 'G1'), (4459, 'S', 'G1')]
+### best rare-phase queries
+Prophase 29531 {'cnn_labelfree': 0.92, 'cnn_all': 1.0, 'hog_labelfree': 0.83, 'intensity_hist': 0.17, 'nuclear_morphology': 0.0}
+Prophase 11618 {'cnn_labelfree': 0.83, 'cnn_all': 0.92, 'hog_labelfree': 0.67, 'intensity_hist': 0.0, 'nuclear_morphology': 0.08}
+Prophase 20829 {'cnn_labelfree': 0.5, 'cnn_all': 1.0, 'hog_labelfree': 0.5, 'intensity_hist': 0.17, 'nuclear_morphology': 0.25}
+Metaphase 19664 {'cnn_labelfree': 0.42, 'cnn_all': 0.58, 'hog_labelfree': 0.17, 'intensity_hist': 0.0, 'nuclear_morphology': 0.08}
+Metaphase 27629 {'cnn_labelfree': 0.17, 'cnn_all': 0.42, 'hog_labelfree': 0.0, 'intensity_hist': 0.0, 'nuclear_morphology': 0.42}
+Metaphase 17662 {'cnn_labelfree': 0.17, 'cnn_all': 0.58, 'hog_labelfree': 0.0, 'intensity_hist': 0.08, 'nuclear_morphology': 0.08}
+Anaphase 26504 {'cnn_labelfree': 0.08, 'cnn_all': 0.5, 'hog_labelfree': 0.08, 'intensity_hist': 0.0, 'nuclear_morphology': 0.33}
+Anaphase 5271 {'cnn_labelfree': 0.08, 'cnn_all': 0.33, 'hog_labelfree': 0.0, 'intensity_hist': 0.0, 'nuclear_morphology': 0.33}
+Anaphase 2856 {'cnn_labelfree': 0.0, 'cnn_all': 0.25, 'hog_labelfree': 0.17, 'intensity_hist': 0.0, 'nuclear_morphology': 0.25}
+Telophase 2415 {'cnn_labelfree': 1.0, 'cnn_all': 1.0, 'hog_labelfree': 1.0, 'intensity_hist': 0.17, 'nuclear_morphology': 0.83}
+Telophase 1661 {'cnn_labelfree': 0.92, 'cnn_all': 1.0, 'hog_labelfree': 1.0, 'intensity_hist': 0.17, 'nuclear_morphology': 0.83}
+Telophase 21141 {'cnn_labelfree': 1.0, 'cnn_all': 1.0, 'hog_labelfree': 1.0, 'intensity_hist': 0.17, 'nuclear_morphology': 0.75}
+### DNA brightness, median per phase: raw sum, and minus each image's median border value
+               raw  minus_bg
+G1         61640.0   49040.0
+S          69305.0   58398.0
+G2         78971.0   69240.0
+Prophase   77515.0   68921.0
+Metaphase  62379.0   57406.0
+Anaphase   74277.0   66669.0
+Telophase  74021.0   66988.0
+G2/G1 ratio {'raw': 1.281000018119812, 'minus_bg': 1.4119999408721924}
+expected same-phase adjacency by chance: 0.164
+### who retrieves cell 9623 in a top-12 list
+cnn_labelfree [] of 3
+   its own neighbours: {'G2': 7, 'S': 3, 'G1': 2}
+cnn_all [(13603, 'Telophase'), (16992, 'Anaphase'), (18966, 'Anaphase'), (19844, 'Anaphase'), (30924, 'Anaphase')] of 5
+   its own neighbours: {'Telophase': 6, 'Anaphase': 3, 'S': 1, 'Metaphase': 1, 'G2': 1}
+hog_labelfree [(18966, 'Anaphase'), (24533, 'Anaphase'), (28446, 'Prophase')] of 33
+   its own neighbours: {'Telophase': 7, 'Anaphase': 2, 'G2': 2, 'G1': 1}
+intensity_hist [] of 1
+   its own neighbours: {'G1': 7, 'S': 3, 'G2': 2}
+nuclear_morphology [(419, 'Anaphase'), (7454, 'Telophase'), (14026, 'Anaphase')] of 7
+   its own neighbours: {'Anaphase': 4, 'G2': 3, 'S': 2, 'G1': 1, 'Telophase': 1, 'Prophase': 1}

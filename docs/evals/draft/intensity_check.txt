@@ -1,0 +1,4 @@
+brightest DNA pixel per image: min 246, median 255, max 255
+G2/G1 median ratio, nucleus area: 1.39
+G2/G1 median ratio, summed intensity: 1.43
+G2/G1 median ratio, mean intensity: 1.03
